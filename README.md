@@ -1,3 +1,20 @@
+# WithTrip — 개인 포트폴리오
+
+여행 일정 관리 웹 서비스 팀 프로젝트 (2026.07–08)
+
+**담당 영역:** 관리자 기능 및 백엔드 개발
+
+- 관리자 로그인, 대시보드, 회원·여행 일정·공지 관리
+- 신고 처리 흐름 및 추천 규칙 관리
+- TourAPI 관광 데이터 동기화 및 처리 결과 확인
+- DB 연결 과정에서 Hibernate Dialect 관련 오류를 확인하며 개발 환경 문제를 해결
+
+**사용 기술:** Java 21, Spring Boot, MyBatis, Oracle, Thymeleaf, Git. 팀 프로젝트 환경에는 Vue 3, Linux 및 Docker 기반 배포 구성이 포함됩니다.
+
+아래는 팀 프로젝트의 기존 문서입니다. 프로젝트 전체 기능과 개인 담당 영역을 구분하여 정리했습니다.
+
+---
+
 # WithTrip (Travel Planner)
 
 여행 일정과 방문 장소, 이동 동선을 함께 관리하는 4인 팀 프로젝트입니다. 사용자 화면은 **Vue 3 SPA**, 사용자 API는 **Spring Boot REST API**로 구현합니다. 관리자 화면은 **Spring MVC + Thymeleaf**로 서버에서 렌더링합니다.
